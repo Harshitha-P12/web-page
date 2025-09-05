@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My First Webpage</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-image: url('https://images.unsplash.com/photo-1503264116251-35a269479413?auto=format&fit=crop&w=1200&q=80');
+            background-size: cover;       
+            background-position: center;  
+            background-attachment: fixed; 
+            margin: 0;
+            padding: 0;
+        }
+
+        /* Container to hold all content neatly */
+        .container {
+            max-width: 700px;
+            margin: 40px auto;
+            background-color: rgba(255,255,255,0.9);
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0px 4px 15px rgba(0,0,0,0.3);
+            text-align: center;
+        }
+
+        h1 {
+            color: #0066cc;
+            margin-bottom: 15px;
+        }
+
+        p {
+            font-size: 18px;
+            line-height: 1.6;
+        }
+
+        h2 {
+            margin-top: 25px;
+            color: #333;
+        }
+
+        img {
+            width: 300px;   /* bigger favorite image */
+            height: auto;
+            margin: 20px 0;
+            border: 3px solid #333;
+            border-radius: 12px;
+            display: block;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        a {
+            color: #ff6600;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        button {
+            padding: 12px 25px;
+            font-size: 16px;
+            background-color: #0066cc;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            margin-top: 15px;
+        }
+
+        button:hover {
+            background-color: #004d99;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Welcome to My Webpage</h1>
+        <p>This is a simple webpage to learn HTML, CSS, and JavaScript.</p>
+        
+        <h2>About Me</h2>
+        <p>I am learning web development and practicing basic concepts.</p>
+        
+        <h2>My Favorite Image</h2>
+        <img src="https://images.unsplash.com/photo-1586810724476-c294fb7ac01b?q=80&w=736&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Placeholder Image">
+        
+        <h2>Useful Links</h2>
+        <p><a href="https://www.example.com" target="_blank">Visit Example</a></p>
+        
+        <h2>Interact With Me</h2>
+        <button id="myButton">Click Me!</button>
+    </div>
+
+    <script>
+        // JavaScript to show alert when button is clicked
+        const button = document.getElementById("myButton");
+        button.addEventListener("click", function() {
+            alert("Hello! You clicked the button.");
+        });
+    </script>
+</body>
+</html>
+
